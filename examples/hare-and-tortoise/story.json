@@ -1,0 +1,195 @@
+{
+ "title": ["Woh soya", "*kyun *tha?"],
+ "language": "hi",
+ "speed": 1.2,
+ "shots": [
+  {
+   "phrases": [
+    { "say": "बचपन में खरगोश और कछुआ की कहानी तो हम सबने सुनी है.", "caption": "Bachpan mein|*khargosh aur *kachhua|ki kahani toh hum|sabne suni hai." },
+    { "say": "पर कभी सोचा है,", "caption": "Par kabhi *socha hai," },
+    { "say": "उस दिन खरगोश सोया क्यों था?", "caption": "us din khargosh|*soya *kyun *tha?" }
+   ],
+   "tail": 0.4,
+   "scene": 6.4,
+   "music": "soft",
+   "sfx": [
+    { "at": 0.05, "play": "whoosh", "v": 0.4 }
+   ]
+  },
+  {
+   "phrases": [
+    { "say": "सबने कहा, overconfidence.", "caption": "Sabne kaha,|*overconfidence." },
+    { "say": "पर सच कुछ और था.", "caption": "Par *sach *kuch *aur tha." }
+   ],
+   "tail": 0.35,
+   "keys": [
+    ["start", 0],
+    ["phrase:2-0.1", 0.3],
+    ["end", 3.0]
+   ],
+   "music": [
+    ["start", "soft"],
+    ["phrase:2", "low"]
+   ],
+   "sfx": [
+    { "at": 0.6, "play": "whoosh", "v": 0.9 },
+    { "at": 0.38, "play": "pop", "v": 0.6 },
+    { "at": 0.55, "play": "pop", "v": 0.55 },
+    { "at": 0.72, "play": "pop", "v": 0.5 },
+    { "at": 0.89, "play": "pop", "v": 0.45 },
+    { "at": 1.06, "play": "pop", "v": 0.4 },
+    { "at": 1.23, "play": "pop", "v": 0.35 },
+    { "at": 1.4, "play": "pop", "v": 0.3 },
+    { "at": 1.57, "play": "pop", "v": 0.25 },
+    { "at": 2.0, "play": "chime", "v": 0.5 }
+   ]
+  },
+  {
+   "phrases": [
+    { "say": "Race से एक रात पहले,", "caption": "Race se *ek *raat *pehle," },
+    { "say": "खरगोश ने कछुए को अकेले practice करते देखा.", "caption": "khargosh ne kachhue ko|*akele *practice karte dekha." },
+    { "say": "वो बार बार गिर रहा था,", "caption": "Woh *baar *baar gir raha tha," },
+    { "say": "पर रुक नहीं रहा था.", "caption": "par *ruk *nahi raha tha." }
+   ],
+   "tail": 0.3,
+   "scene": 6.75,
+   "music": "low",
+   "sfx": [
+    { "at": "start", "play": "crickets" },
+    { "at": 0.7, "play": "whoosh", "v": 0.4 },
+    { "at": 1.18, "play": "thump" },
+    { "at": 1.2, "play": "scuff", "v": 0.4 },
+    { "at": 2.3, "play": "whoosh", "v": 0.3 },
+    { "at": 3.7, "play": "whoosh", "v": 0.4 },
+    { "at": 4.18, "play": "thump" },
+    { "at": 4.2, "play": "scuff", "v": 0.4 },
+    { "at": 5.3, "play": "whoosh", "v": 0.3 }
+   ]
+  },
+  {
+   "phrases": [
+    { "say": "कछुआ बोला,", "caption": "Kachhua bola," },
+    { "say": "कल हार गया, तो फिर कभी race नहीं करूंगा.", "caption": "\"Kal *haar gaya,|toh phir kabhi|race *nahi karunga.\"" }
+   ],
+   "tail": 0.5,
+   "keys": [
+    ["start", 0],
+    ["phrase:2", 0.75],
+    ["voiceend", 3.25],
+    ["end", 3.6]
+   ],
+   "music": "low",
+   "sfx": [
+    { "at": "start", "play": "crickets" }
+   ]
+  },
+  {
+   "phrases": [
+    { "say": "अगले दिन, खरगोश सबसे आगे था.", "caption": "Agle din,|khargosh *sabse *aage tha." },
+    { "say": "Finish line बिल्कुल सामने थी.", "caption": "*Finish *line|bilkul saamne thi." },
+    { "say": "पर वो रुक गया.", "caption": "Par woh *ruk *gaya." }
+   ],
+   "tail": 1.05,
+   "keys": {
+    "minecraft": [
+     ["phrase:3-0.14", 2.7]
+    ],
+    "stick-figure": [
+     ["phrase:3-0.14", 2.6]
+    ]
+   },
+   "music": [
+    ["start", "soft"],
+    ["phrase:3-0.14", "off"]
+   ],
+   "sfx": [
+    { "at": "start", "play": "steps", "until": "phrase:3-0.14", "every": 0.185 },
+    { "at": "phrase:3-0.14", "play": "scuff" },
+    { "at": "phrase:3+0.25", "play": "thump", "v": 0.8 }
+   ]
+  },
+  {
+   "phrases": [
+    { "say": "पेड़ के नीचे लेटा,", "caption": "Ped ke neeche leta," },
+    { "say": "और आंखें बंद कर ली.", "caption": "aur *aankhein *band kar li." },
+    { "say": "पर वो सोया नहीं था.", "caption": "Par woh *soya *nahi *tha.", "pause": 0.18 }
+   ],
+   "tail": 1.05,
+   "keys": [
+    ["start", 0],
+    ["word:12", 3.45]
+   ],
+   "music": [
+    ["start", "low"],
+    ["phrase:3", "soft"]
+   ],
+   "sfx": [
+    { "at": 0.4, "play": "whoosh", "v": 0.4 },
+    { "at": 0.62, "play": "thump", "v": 0.7 },
+    { "at": 3.45, "play": "chime", "v": 0.9 }
+   ]
+  },
+  {
+   "phrases": [
+    { "say": "कछुआ जीत गया.", "caption": "Kachhua *jeet *gaya." },
+    { "say": "और सबसे ज़ोर से clap, खरगोश ने किया.", "caption": "Aur sabse zor se *clap,|*khargosh ne kiya." }
+   ],
+   "tail": 0.45,
+   "keys": [
+    ["start", 0.25],
+    ["phrase:2-0.08", 1.97]
+   ],
+   "music": "full",
+   "sfx": [
+    { "at": 0.42, "play": "boom", "v": 0.9 },
+    { "at": 0.5, "play": "chime" },
+    { "at": "phrase:1+0.4", "play": "crowd" },
+    { "at": 2.09, "play": "claps", "v": 0.9 },
+    { "at": 0.65, "play": "pop", "v": 0.7 },
+    { "at": 1.0, "play": "pop", "v": 0.7 },
+    { "at": 1.35, "play": "pop", "v": 0.7 },
+    { "at": 1.8, "play": "pop", "v": 0.7 }
+   ]
+  },
+  {
+   "phrases": [
+    { "say": "उस दिन के बाद,", "caption": "Us din ke baad," },
+    { "say": "कछुआ कभी किसी race से नहीं डरा.", "caption": "kachhua kabhi kisi race se|*nahi *dara." }
+   ],
+   "tail": 0.5,
+   "scene": 3.2,
+   "music": "full",
+   "sfx": [
+    { "at": "start", "play": "whoosh", "v": 0.5 }
+   ]
+  },
+  {
+   "phrases": [
+    { "say": "हर बार जीतना ज़रूरी नहीं होता.", "caption": "Har baar *jeetna|zaroori nahi hota." },
+    { "say": "कभी कभी, किसी को खुद पर believe करवाना,", "caption": "Kabhi kabhi,|kisi ko *khud *par|*believe karwana," },
+    { "say": "उससे बड़ी जीत होती है.", "caption": "usse *badi *jeet hoti hai.", "pause": 0.08 }
+   ],
+   "tail": 0.75,
+   "scene": 6.1,
+   "music": "soft",
+   "card": { "text": [ "Some wins are", "*not *yours." ], "at": "phrase:3" },
+   "sfx": [
+    { "at": "phrase:3", "play": "chime", "v": 0.6 }
+   ]
+  },
+  {
+   "phrases": [
+    { "say": "ये उस दोस्त को भेजो,", "caption": "Ye us *dost ko *bhejo," },
+    { "say": "जिसने कभी तुम्हारे लिए अपनी race रोकी थी.", "caption": "jisne kabhi tumhare liye|apni *race *roki *thi." }
+   ],
+   "tail": 0.55,
+   "scene": 3.6,
+   "music": "soft",
+   "sfx": [
+    { "at": 1.1, "play": "whoosh", "v": 0.35 },
+    { "at": 1.35, "play": "thump", "v": 0.6 },
+    { "at": "word:5", "play": "pop", "v": 0.7 }
+   ]
+  }
+ ]
+}

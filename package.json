@@ -1,0 +1,11 @@
+{
+  "name": "animated-story-skill",
+  "version": "1.0.0",
+  "description": "A Claude Code skill that turns a short story into an animated vertical reel, in stick figure or blocky style.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": { "setup": "npm install && playwright install chromium", "doctor": "node scripts/story.mjs doctor" },
+  "dependencies": { "playwright": "1.65.0", "three": "0.169.0" }
+}

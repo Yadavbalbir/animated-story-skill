@@ -1,0 +1,10 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Poppins;font-weight:700;src:url(engine/fonts/Poppins-Bold.ttf)}
+*{margin:0}body{background:#000;width:1080px;height:1920px;overflow:hidden}canvas{display:block}</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="engine/stick-figure/lib.js"></script><script src="engine/stick-figure/chars.js"></script><script src="engine/stick-figure/env.js"></script>
+<script src="engine/stick-figure/stage.js"></script><script src="scenes.js"></script>
+<script>
+window.renderShot = (s, t) => { X.setTransform(1, 0, 0, 1, 0, 0); X.globalAlpha = 1; if (!SHOTS[s]) throw Error('stick-figure.js has no shot ' + s); SHOTS[s](t); post(t); };
+document.fonts.load('700 80px Poppins').then(() => { window.__built = true; });
+</script></body></html>

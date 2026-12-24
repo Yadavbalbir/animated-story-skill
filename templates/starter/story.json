@@ -1,0 +1,70 @@
+{
+ "title": ["The lion", "*laughed."],
+ "language": "en",
+ "speed": 1,
+ "shots": [
+  {
+   "phrases": [
+    { "caption": "A tiny mouse|told a lion," },
+    { "caption": "*one *day|I will help you." },
+    { "caption": "The lion *laughed." }
+   ],
+   "keys": [
+    ["start", 0],
+    ["phrase:2", 2],
+    ["phrase:3", 4],
+    ["end", 5.6]
+   ],
+   "music": "soft",
+   "sfx": [
+    { "at": "phrase:2", "play": "pop", "v": 0.6 },
+    { "at": "phrase:3", "play": "boom", "v": 0.6 }
+   ]
+  },
+  {
+   "phrases": [
+    { "caption": "Then a hunter's net|*caught him." },
+    { "caption": "He *roared.", "pause": 0.1 },
+    { "caption": "*Nobody came.", "pause": 0.3 }
+   ],
+   "keys": [
+    ["start", 0],
+    ["word:5", 1.0],
+    ["phrase:2", 2.2],
+    ["phrase:3", 3.6],
+    ["end", 5]
+   ],
+   "music": [
+    ["start", "low"],
+    ["phrase:3-0.1", "off"]
+   ],
+   "sfx": [
+    { "at": "start", "play": "crickets" },
+    { "at": 0.75, "play": "whoosh" },
+    { "at": 1.0, "play": "thump" },
+    { "at": "phrase:2", "play": "boom", "v": 0.8 }
+   ]
+  },
+  {
+   "phrases": [
+    { "caption": "Only the *mouse did." },
+    { "caption": "Never measure|a *friend by their *size." }
+   ],
+   "keys": [
+    ["start", 0],
+    ["phrase:2", 2.4]
+   ],
+   "tail": 0.9,
+   "music": [
+    ["start", "soft"],
+    ["phrase:2", "full"]
+   ],
+   "card": { "text": [ "Small friends,", "*big *hearts." ], "at": "word:9" },
+   "sfx": [
+    { "at": 0.2, "play": "steps", "for": 1.0, "every": 0.16 },
+    { "at": 1.5, "play": "clap", "v": 0.6 },
+    { "at": "phrase:2", "play": "chime" }
+   ]
+  }
+ ]
+}

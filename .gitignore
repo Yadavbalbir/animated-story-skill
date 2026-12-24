@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+.DS_Store
+.venv/
+# story folders made while trying things out
+out/
+*.mp4
+*.wav
+*.mp3
+*.m4a
+.env*
